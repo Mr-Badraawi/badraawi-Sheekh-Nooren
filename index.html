@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qur'an Offline Player</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#4f46e5" />
+</head>
+<body>
+  <h1>📖 Qur'an Offline Player</h1>
+
+  <div class="player">
+    <select id="surahSelect">
+    
+        <option value="audio/001.mp3">Surah Al-Fatiha (001)</option>
+        <option value="audio/002.mp3">Surah Al-Baqarah (002)</option>
+        <option value="audio/003.mp3">Surah Aal-E-Imran (003)</option>
+        <option value="audio/004.mp3">Surah An-Nisa (004)</option>
+        <option value="audio/005.mp3">Surah Al-Ma'idah (005)</option>
+        <option value="audio/006.mp3">Surah Al-An'am (006)</option>
+        <option value="audio/007.mp3">Surah Al-A'raf (007)</option>
+        <option value="audio/008.mp3">Surah Al-Anfal (008)</option>
+        <option value="audio/009.mp3">Surah At-Tawbah (009)</option>
+        <option value="audio/010.mp3">Surah Yunus (010)</option>
+
+        <option value="audio/011.mp3">Surah Hud (011)</option>
+        <option value="audio/012.mp3">Surah Yusuf (012)</option>
+        <option value="audio/013.mp3">Surah Ar-Ra'd (013)</option>
+        <option value="audio/014.mp3">Surah Ibrahim (014)</option>
+        <option value="audio/015.mp3">Surah Al-Hijr (015)</option>
+        <option value="audio/016.mp3">Surah An-Nahl (016)</option>
+        <option value="audio/017.mp3">Surah Al-Isra (017)</option>
+        <option value="audio/018.mp3">Surah Al-Kahf (018)</option>
+        <option value="audio/019.mp3">Surah Maryam (019)</option>
+        <option value="audio/020.mp3">Surah Ta-Ha (020)</option>
+
+        <option value="audio/021.mp3">Surah Al-Anbiya (021)</option>
+        <option value="audio/022.mp3">Surah Al-Hajj (022)</option>
+        <option value="audio/023.mp3">Surah Al-Mu’minun (023)</option>
+        <option value="audio/024.mp3">Surah An-Nur (24)</option>
+        <option value="audio/025.mp3">Surah Al-Furqan (025)</option>
+        <option value="audio/026.mp3">Surah Ash-Shu'ara (026)</option>
+        <option value="audio/027.mp3">Surah An-Naml (027)</option>
+        <option value="audio/028.mp3">Surah Al-Qasas (028)</option>
+        <option value="audio/029.mp3">Surah Al-Ankabut (029)</option>
+        <option value="audio/030.mp3">Surah Ar-Rum (030)</option>
+
+        <option value="audio/031.mp3">Surah Luqman (031)</option>
+        <option value="audio/032.mp3">Surah As-Sajdah (032)</option>
+        <option value="audio/033.mp3">Surah Al-Ahzab (033)</option>
+        <option value="audio/034.mp3">Surah Saba (034)</option>
+        <option value="audio/035.mp3">Surah Fatir (035)</option>
+        <option value="audio/036.mp3">Surah Ya-Sin (036)</option>
+        <option value="audio/037.mp3">Surah As-Saffat (037)</option>
+        <option value="audio/038.mp3">Surah Sad (038)</option>
+        <option value="audio/039.mp3">Surah Az-Zumar (039)</option>
+        <option value="audio/040.mp3">Surah Ghafir (040)</option>
+
+        <option value="audio/041.mp3">Surah Fussilat (041)</option>
+        <option value="audio/042.mp3">Surah Ash-Shura (042)</option>
+        <option value="audio/043.mp3">Surah Az-Zukhruf (043)</option>
+        <option value="audio/044.mp3">Surah Ad-Dukhan (044)</option>
+        <option value="audio/045.mp3">Surah Al-Jathiyah (045)</option>
+        <option value="audio/046.mp3">Surah Al-Ahqaf (046)</option>
+        <option value="audio/047.mp3">Surah Muhammad (047)</option>
+        <option value="audio/048.mp3">Surah Al-Fath (048)</option>
+        <option value="audio/049.mp3">Surah Al-Hujurat (049)</option>
+        <option value="audio/050.mp3">Surah Qaf (050)</option>
+
+        <option value="audio/051.mp3">Surah Adh-Dhariyat (051)</option>
+        <option value="audio/052.mp3">Surah At-Tur (052)</option>
+        <option value="audio/053.mp3">Surah An-Najm (053)</option>
+        <option value="audio/054.mp3">Surah Al-Qamar (054)</option>
+        <option value="audio/055.mp3">Surah Ar-Rahman (055)</option>
+        <option value="audio/056.mp3">Surah Al-Waqi'ah (056)</option>
+        <option value="audio/057.mp3">Surah Al-Hadid (057)</option>
+        <option value="audio/058.mp3">Surah Al-Mujadila (058)</option>
+        <option value="audio/059.mp3">Surah Al-Hashr (059)</option>
+        <option value="audio/060.mp3">Surah Al-Mumtahanah (060)</option>
+
+        <option value="audio/061.mp3">Surah As-Saf (061)</option>
+        <option value="audio/062.mp3">Surah Al-Jumu'ah (062)</option>
+        <option value="audio/063.mp3">Surah Al-Munafiqun (063)</option>
+        <option value="audio/064.mp3">Surah At-Taghabun (064)</option>
+        <option value="audio/065.mp3">Surah At-Talaq (065)</option>
+        <option value="audio/066.mp3">Surah At-Tahrim (066)</option>
+        <option value="audio/067.mp3">Surah Al-Mulk (067)</option>
+        <option value="audio/068.mp3">Surah Al-Qalam (068)</option>
+        <option value="audio/069.mp3">Surah Al-Haaqqa (069)</option>
+        <option value="audio/070.mp3">Surah Al-Ma'arij (070)</option>
+
+        <option value="audio/071.mp3">Surah Nuh (071)</option>
+        <option value="audio/072.mp3">Surah Al-Jinn (072)</option>
+        <option value="audio/073.mp3">Surah Al-Muzzammil (073)</option>
+        <option value="audio/074.mp3">Surah Al-Muddathir (074)</option>
+        <option value="audio/075.mp3">Surah Al-Qiyamah (075)</option>
+        <option value="audio/076.mp3">Surah Al-Insan (076)</option>
+        <option value="audio/077.mp3">Surah Al-Mursalat (077)</option>
+        <option value="audio/078.mp3">Surah An-Naba (078)</option>
+        <option value="audio/079.mp3">Surah An-Nazi'at (079)</option>
+        <option value="audio/080.mp3">Surah Abasa (080)</option>
+
+        <option value="audio/081.mp3">Surah At-Takwir (081)</option>
+        <option value="audio/082.mp3">Surah Al-Infitar (082)</option>
+        <option value="audio/083.mp3">Surah Al-Mutaffifin (083)</option>
+        <option value="audio/084.mp3">Surah Al-Inshiqaq (084)</option>
+        <option value="audio/085.mp3">Surah Al-Buruj (085)</option>
+        <option value="audio/086.mp3">Surah At-Tariq (086)</option>
+        <option value="audio/087.mp3">Surah Al-A'la (087)</option>
+        <option value="audio/088.mp3">Surah Al-Ghashiyah (088)</option>
+        <option value="audio/089.mp3">Surah Al-Fajr (089)</option>
+        <option value="audio/090.mp3">Surah Al-Balad (090)</option>
+
+        <option value="audio/091.mp3">Surah Ash-Shams (091)</option>
+        <option value="audio/092.mp3">Surah Al-Layl (092)</option>
+        <option value="audio/093.mp3">Surah Ad-Duha (093)</option>
+        <option value="audio/094.mp3">Surah Ash-Sharh (094)</option>
+        <option value="audio/095.mp3">Surah At-Tin (095)</option>
+        <option value="audio/096.mp3">Surah Al-Alaq (096)</option>
+        <option value="audio/097.mp3">Surah Al-Qadr (097)</option>
+        <option value="audio/098.mp3">Surah Al-Bayyinah (098)</option>
+        <option value="audio/099.mp3">Surah Az-Zalzalah (099)</option>
+        <option value="audio/100.mp3">Surah Al-Adiyat (100)</option>
+
+        <option value="audio/101.mp3">Surah Al-Qari'ah (101)</option>
+        <option value="audio/102.mp3">Surah At-Takathur (102)</option>
+        <option value="audio/103.mp3">Surah Al-Asr (103)</option>
+        <option value="audio/104.mp3">Surah Al-Humazah (104)</option>
+        <option value="audio/105.mp3">Surah Al-Fil (105)</option>
+        <option value="audio/106.mp3">Surah Quraysh (106)</option>
+        <option value="audio/107.mp3">Surah Al-Ma'un (107)</option>
+        <option value="audio/108.mp3">Surah Al-Kawthar (108)</option>
+        <option value="audio/109.mp3">Surah Al-Kafirun (109)</option>
+        <option value="audio/110.mp3">Surah An-Nasr (110)</option>
+
+        <option value="audio/111.mp3">Surah Al-Masad (111)</option>
+        <option value="audio/112.mp3">Surah Al-Ikhlas (112)</option>
+        <option value="audio/113.mp3">Surah Al-Falaq (113)</option>
+        <option value="audio/114.mp3">Surah An-Nas (114)</option>
+
+
+
+
+
+
+
+    </select>
+
+    <audio id="player" controls></audio>
+
+    <div class="buttons">
+      <button onclick="playAudio()">▶️ Play</button>
+      <button onclick="pauseAudio()">⏸️ Pause</button>
+      <button onclick="stopAudio()">⏹️ Stop</button>
+    </div>
+  </div>
+
+  <p id="status"></p>
+
+  <script>
+    const player = document.getElementById('player');
+    const select = document.getElementById('surahSelect');
+    const status = document.getElementById('status');
+
+    player.src = select.value;
+
+    select.addEventListener('change', () => {
+      player.src = select.value;
+      player.play();
+      status.innerText = 'Now Playing: ' + select.options[select.selectedIndex].text;
+    });
+
+    function playAudio() {
+      player.play();
+      status.innerText = 'Now Playing: ' + select.options[select.selectedIndex].text;
+    }
+
+    function pauseAudio() {
+      player.pause();
+      status.innerText = 'Paused';
+    }
+
+    function stopAudio() {
+      player.pause();
+      player.currentTime = 0;
+      status.innerText = 'Stopped';
+    }
+
+    // Register Service Worker
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('✅ Service Worker Registered'))
+        .catch(err => console.log('SW failed:', err));
+    }
+  </script>
+  <h1>📖 Waxa Si Bilaash ah, Kuugu Diyaariyay Mohamed</h1>
+  <h2>📖 Hadba intaad Quraanka dhagaysato ajar ayaa kuu socda</h2>
+</body>
+</html>
